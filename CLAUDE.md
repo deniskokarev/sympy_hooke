@@ -66,14 +66,14 @@ over time and velocity is a derivative of coordinate `l` over time.
 
 ## Friction
 
-The system of the spring and mass located horizontally on a surface with a small, but a non-zero friction coefficient `mu`.
+Assume no friction
 
 ## Layout
 
 The first notebook cell describes with a problem and 2 laws. Next goes a simple diagram either in ASCII or in SVG.
 
-The next step is a differential equation of the second order. Rely on SimPy so solve the equation into an exponential solution
+The next step is a differential equation of the second order. Rely on SymPy so solve the equation into an exponential solution
 and proceed to a trigonometric solution using Euler formula.
 
 Output the derived trigonometric formula for horizontal mass `m` movement on the spring with stiffness `k` on the surface
-with friction coefficient `mu` with initial offset `x`. Make it in the form of `x = f(t)`
+with no friction with initial offset `x0`. Make it in the form of `x = f(t)`
